@@ -25,9 +25,11 @@ role:               Backend Systems Engineer (in training)
 degree:              B.Tech Information Technology — IMS Engineering College, Ghaziabad (2024–2028)
 leadership:          HackerRank Campus Technical Lead (300+ students mentored) · GFG Campus Ambassador (2 terms)
                      AWS Student Builder Group Leader — IMSEC (2026–2027)
+                     Technical Coordinator & Event Lead — Techspardha 2026 Ideathon · Unstop Campus Champion
 currently_building:  AEGIS — real-time emergency response coordination platform
 currently_learning:  Distributed systems — concurrency, async orchestration, WebSocket broadcast at scale
 looking_for:         Backend engineering internships — FAANG & high-growth product teams
+dsa:                 LeetCode 300+ solved (100+ Medium) · 1500 contest rating (top 40%) · 50-day & 100-day badges
 ```
 
 I care about the boring parts of engineering that make systems trustworthy — auth that's actually secure, queries that don't fall over at scale, and services that stay observable when something breaks at 2 AM.
@@ -53,7 +55,7 @@ Classifies incident severity via ML, assigns the nearest ambulance, computes the
 | Concurrent Users | **1,000+** |
 | Query Load Reduction | **50%** |
 
-**Far Away 2026 International Hackathon** (Chandigarh University) — Top 100 of 13,000+ registrations, currently in Round 2, competing for a fully sponsored trip to Japan
+**Far Away 2026 International Hackathon** (Chandigarh University) — Top 100 of 13,000+ registrations, Round 2 finalist
 
 [**Live Demo**](https://lifelineai-git-main-alsas-projects-737cc79e.vercel.app) · [**Repository**](https://github.com/Ansh811-hub/AEGIS.)
 
@@ -82,6 +84,9 @@ Built for **DECODE SIH 2026 — Grand Finale** (OSCode, IIIT Delhi) under track 
 **AWS Student Builder Group Leader** · IMS Engineering College · *2026 – 2027*
 Founding and leading the campus AWS Student Builder Group — building out an interested-student community from the ground up and running a 6-event program across the year covering cloud fundamentals, architecture, and hands-on AWS labs.
 
+**Technical Coordinator & Event Lead** · Genesis Technical Society — IMSEC · *2026 – Present*
+Owned planning, registrations, submission review, judging coordination, and volunteer management for the Techspardha 2026 Ideathon (340+ teams), including technical infrastructure and a 3-round evaluation. Funnel: Top 30 (Round 1) → Top 15 (Round 2) → Top 2 (Final). Competed in the same event in 2025 and won 1st place.
+
 **Campus Technical Lead** · HackerRank — IMSEC · *Jan 2026 – Present*
 Organized contests and workshops, growing algorithmic problem-solving participation 60%+. Technical architect across hackathons, delivering production-ready demos in 24–36 hour sprints. Mentored 300+ third-year CSE students in DSA, system design, and interview prep.
 
@@ -89,7 +94,7 @@ Organized contests and workshops, growing algorithmic problem-solving participat
 Ran DSA workshops and mentorship programs across two consecutive terms as GFG Campus Ambassador. Organized and hosted a 300+ attendee offline mentorship event in the college auditorium alongside **Chandhan Jha, Associate Director, GeeksforGeeks**.
 
 **Cloud Virtual Intern** · AWS Academy (AICTE) · *2026*
-Completed the 8-week AWS Academy Cloud Foundations and Cloud Architecting courses, earning **Grade O (Outstanding)** — Certificate ID `420a9bc474b5ee28e81e`.
+Completed the 8-week AWS Academy Cloud Foundations and Cloud Architecting courses, earning **Grade O (Outstanding)** — Certificate ID `420a9bc474b5ee28e81e`. Google Cloud Generative AI virtual track (EduSkills) at 93% completion.
 
 <br/>
 
@@ -108,7 +113,7 @@ Frontend: scroll-driven depth animation (GSAP + ScrollTrigger), custom design to
 
 ## Portfolio
 
-Full portfolio site — in progress. Link goes here once it's live.
+[**portfolio-amber-three-42.vercel.app**](https://portfolio-amber-three-42.vercel.app) — project case studies (AEGIS, IntelliFlow AI, StartupOps), achievements, and downloadable resume.
 
 <br/>
 
@@ -116,9 +121,10 @@ Full portfolio site — in progress. Link goes here once it's live.
 
 - **Far Away 2026 International Hackathon** (Chandigarh University) — Top 100 of 13,000+ registrations with **AEGIS**; Round 2 contestant, competing for a fully sponsored trip to Japan
 - **DECODE SIH 2026 — Grand Finale Finalist**, organized by OSCode at IIIT Delhi (Sept 5, 2026) — built **IntelliFlow AI**
-- **Internal SIH-26**, IMS Engineering College (Sept 3, 2026) — participant, college-level Smart India Hackathon round
+- **1st Rank, Internal SIH-26**, IMS Engineering College (Sept 3, 2026) — topped the college-level Smart India Hackathon screening with IntelliFlow AI and advanced to the national grand finale
 - **Top 5, Techpreneur — Udyamitsav 2026, IIT Jammu** (100+ teams): sole architect of StartupOps, designed and delivered in a 36-hour sprint
 - **1st Place — Tech Spardha 2k25 Ideathon** (IMS Engineering College, Nov 2025): won with Meditrack's real-time scalable backend and RBAC system
+- **Technical Coordinator & Event Lead, Techspardha 2026 Ideathon** (IMS Engineering College, Oct 2026) — ran a 340+ team, 3-round ideathon one year after winning it as a participant
 - **HackerRank Campus Tech Lead + GFG Ambassador (2 consecutive terms)**: recognized for mentoring 300+ third-year CSE students, building a placement-ready engineering culture campus-wide
 
 <div align="center">
@@ -167,11 +173,13 @@ Full portfolio site — in progress. Link goes here once it's live.
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
@@ -199,7 +207,7 @@ Full portfolio site — in progress. Link goes here once it's live.
 
 | | | | |
 |:---:|:---:|:---:|:---:|
-| **2** Flagship builds | **6** Hackathons/Ideathons | **1** 1st place win | **3** Top-100 finishes |
+| **2** Flagship builds | **6** Hackathons/Ideathons | **2** First-place results | **3** Top-100 finishes |
 
 </div>
 
@@ -213,6 +221,12 @@ Full portfolio site — in progress. Link goes here once it's live.
 <img src="./assets/imsec-cu-campus.jpg" alt="Chandigarh University campus" width="280"/>
 <br/>
 <sub><i>Far Away 2026, Round 2 — Chandigarh University</i></sub>
+
+<br/><br/>
+
+<img src="./assets/techspardha-2k26-ideathon-ceremony.jpg" alt="Techspardha 2K26 Ideathon — closing ceremony, IMS Engineering College" width="560"/>
+<br/>
+<sub><i>Techspardha 2K26 Ideathon — closing ceremony</i></sub>
 </div>
 
 <br/>
